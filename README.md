@@ -2,11 +2,6 @@
 
 A lightweight, human-like text typing automation tool for Windows. Auto Typer simulates realistic keystroke timing to automatically type text with natural delays and pauses—perfect for automating tedious typing tasks.
 
-### Download for windows:
-
-## ✨ Featureshttps://sourceforge.net/projects/auto-typer/
-
-
 
 - **Human-Like Typing**: Simulates natural keystroke timing (150-500ms delays between characters)
 
